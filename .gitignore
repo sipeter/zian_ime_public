@@ -1,0 +1,22 @@
+# Public documentation only. App downloads use Google Play.
+*
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/docs/
+!/README.md
+!/README.en.md
+!/docs/USAGE.md
+!/docs/USAGE.en.md
+!/CHANGELOG.md
+!/index.en.html
+!/privacy-20261116.html
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/.github/ISSUE_TEMPLATE/feature_request.md
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.nojekyll
+!/index.html
+!/privacy.html
+!/PRIVACY.md
+!/.gitignore
