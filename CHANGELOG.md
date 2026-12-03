@@ -2,6 +2,14 @@
 
 [简体中文介绍](README.md) · [English overview](README.en.md)
 
+## 0.9.8.2
+
+- 新增万象离线上下文语法包（`.zgram`）支持，可在拼音词库设置中直接导入、开关或卸载，提升长句同音词准确率。
+- 修复 26 键邻键纠错偶发抢占精确拼音候选的问题。
+
+- Added support for importing offline Wanxiang grammar packs (`.zgram`) with toggle and removal options to improve long-sentence accuracy.
+- Fixed an issue where 26-key adjacent-key correction could override exact Pinyin matches.
+
 ## 0.9.8.1
 
 - 修复同音单字翻页时生僻字缺失的问题，优化用户自造词的全拼与简拼召回置顶体验。
